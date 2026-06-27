@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPM Careers | Gateway to IIMs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f7f9fc;
+color:#222;
+}
+
+a{
+text-decoration:none;
+}
+
+.container{
+width:90%;
+max-width:1300px;
+margin:auto;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#fff;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+font-size:32px;
+font-weight:800;
+color:#d10000;
+}
+
+.logo span{
+display:block;
+font-size:13px;
+font-weight:500;
+letter-spacing:2px;
+color:#555;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+font-size:16px;
+font-weight:500;
+color:#222;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#d10000;
+}
+
+.phone{
+font-weight:700;
+color:#d10000;
+margin-right:20px;
+}
+
+.apply-btn{
+background:#d10000;
+padding:12px 28px;
+color:#fff;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.apply-btn:hover{
+background:#9f0000;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+margin-top:95px;
+
+padding:80px 0;
+
+background:linear-gradient(120deg,#fff,#fff5f5);
+
+}
+
+.hero-wrapper{
+
+display:grid;
+
+grid-template-columns:1.2fr .8fr;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.hero h3{
+
+font-size:18px;
+
+color:#d10000;
+
+margin-bottom:10px;
+
+}
+
+.hero h1{
+
+font-size:58px;
+
+line-height:1.2;
+
+margin-bottom:25px;
+
+font-weight:800;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#555;
+
+margin-bottom:35px;
+
+}
+
+.rating{
+
+display:flex;
+
+gap:40px;
+
+margin-bottom:35px;
+
+flex-wrap:wrap;
+
+}
+
+.rating div{
+
+background:#fff;
+
+padding:18px;
+
+border-radius:12px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.rating h2{
+
+color:#d10000;
+
+font-size:28px;
+
+}
+
+.hero-btn{
+
+display:flex;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:15px 32px;
+
+border-radius:40px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.primary{
+
+background:#d10000;
+
+color:#fff;
+
+}
+
+.primary:hover{
+
+background:#aa0000;
+
+}
+
+.secondary{
+
+border:2px solid #d10000;
+
+color:#d10000;
+
+}
+
+.secondary:hover{
+
+background:#d10000;
+
+color:white;
+
+}
+
+/* ================= FORM ================= */
+
+.form-card{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 15px 45px rgba(0,0,0,.08);
+
+}
+
+.form-card h2{
+
+margin-bottom:8px;
+
+}
+
+.form-card p{
+
+margin-bottom:25px;
+
+color:#666;
+
+}
+
+.input-box{
+
+margin-bottom:18px;
+
+}
+
+.input-box label{
+
+display:block;
+
+margin-bottom:8px;
+
+font-weight:600;
+
+}
+
+.input-box input,
+
+.input-box select{
+
+width:100%;
+
+padding:15px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+font-size:15px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.input-box input:focus,
+
+.input-box select:focus{
+
+border-color:#d10000;
+
+}
+
+.submit-btn{
+
+width:100%;
+
+padding:16px;
+
+background:#d10000;
+
+border:none;
+
+color:white;
+
+font-size:17px;
+
+font-weight:600;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.submit-btn:hover{
+
+background:#a50000;
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.hero-wrapper{
+
+grid-template-columns:1fr;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+IPM CAREERS
+
+<span>Gateway to IIMs</span>
+
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">Courses & Programs</a></li>
+
+<li><a href="#">Our Centers</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+<div>
+
+<span class="phone">+91 96163 83524</span>
+
+<a href="#" class="apply-btn">Apply Now</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container hero-wrapper">
+
+<div>
+
+<h3>India's Most Trusted IPMAT Coaching Institute</h3>
+
+<h1>Your Direct Route to IIMs after Class 12th</h1>
+
+<p>
+
+Empowering bright minds to clear IPMAT, JIPMAT & NPAT.
+
+Learn directly from top-tier faculties, IIM Alumni mentors,
+
+and structured preparation plans tailored to maximize
+
+your success rate.
+
+</p>
+
+<div class="rating">
+
+<div>
+
+<h2>4.8★</h2>
+
+<p>Google Reviews</p>
+
+</div>
+
+<div>
+
+<h2>1000+</h2>
+
+<p>Successful Admits</p>
+
+</div>
+
+<div>
+
+<h2>1-on-1</h2>
+
+<p>Alumni Mentorship</p>
+
+</div>
+
+</div>
+
+<div class="hero-btn">
+
+<a href="#" class="btn primary">Explore Programs</a>
+
+<a href="#" class="btn secondary">Find a Center</a>
+
+</div>
+
+</div>
+
+<div class="form-card">
+
+<h2>Free Consultation</h2>
+
+<p>Book a Free Guidance Call</p>
+
+<form>
+
+<div class="input-box">
+
+<label>Full Name *</label>
+
+<input type="text" placeholder="e.g. Priyanshu Sharma">
+
+</div>
+
+<div class="input-box">
+
+<label>WhatsApp Number *</label>
+
+<input type="tel" placeholder="9876543210">
+
+</div>
+
+<div class="input-box">
+
+<label>Email Address</label>
+
+<input type="email" placeholder="user@gmail.com">
+
+</div>
+
+<div class="input-box">
+
+<label>Preferred Mode</label>
+
+<select>
+
+<option>Online Interactive Classes</option>
+
+<option>Offline Classroom</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>Select Program</label>
+
+<select>
+
+<option>IPMAT 2027 Program</option>
+
+<option>JIPMAT Program</option>
+
+<option>NPAT Program</option>
+
+</select>
+
+</div>
+
+<button class="submit-btn">
+
+Submit Quick Inquiry
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
